@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:18:08.120173+00:00",
+  "updated_at": "2026-12-07T22:42:21.391704+00:00",
   "tour": "WTA",
   "source": "https://live-tennis.eu/pl/oficjalny-ranking-wta",
   "ranking": [
@@ -181,27 +181,27 @@
     },
     {
       "rank": 45,
-      "player": "Kamilla Rakhimova"
-    },
-    {
-      "rank": 46,
       "player": "Hailey Baptiste"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "player": "Katerina Siniakova"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "player": "Kimberly Birrell"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "player": "Barbora Krejcikova"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "player": "Katie Boulter"
+    },
+    {
+      "rank": 50,
+      "player": "Sonay Kartal"
     },
     {
       "rank": 51,
@@ -213,31 +213,31 @@
     },
     {
       "rank": 53,
-      "player": "Sonay Kartal"
-    },
-    {
-      "rank": 54,
       "player": "Lilli Tagger"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "player": "Yulia Starodubtseva"
     },
     {
-      "rank": 56,
+      "rank": 55,
       "player": "Anhelina Kalinina"
     },
     {
-      "rank": 57,
+      "rank": 56,
       "player": "Paula Badosa"
     },
     {
-      "rank": 58,
+      "rank": 57,
       "player": "Clara Tauson"
     },
     {
-      "rank": 59,
+      "rank": 58,
       "player": "Alycia Parks"
+    },
+    {
+      "rank": 59,
+      "player": "Kamilla Rakhimova"
     },
     {
       "rank": 60,
@@ -265,31 +265,31 @@
     },
     {
       "rank": 66,
-      "player": "Tamara Korpatsch"
-    },
-    {
-      "rank": 67,
       "player": "Claire Liu"
     },
     {
-      "rank": 68,
+      "rank": 67,
       "player": "Elena-Gabriela Ruse"
     },
     {
-      "rank": 69,
+      "rank": 68,
       "player": "Camila Osorio"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "player": "Kaitlin Quevedo"
     },
     {
-      "rank": 71,
+      "rank": 70,
       "player": "Maria Timofeeva"
     },
     {
-      "rank": 72,
+      "rank": 71,
       "player": "Elisabetta Cocciaretto"
+    },
+    {
+      "rank": 72,
+      "player": "Tamara Korpatsch"
     },
     {
       "rank": 73,
@@ -309,31 +309,31 @@
     },
     {
       "rank": 77,
-      "player": "Antonia Ruzic"
-    },
-    {
-      "rank": 78,
       "player": "Alina Korneeva"
     },
     {
-      "rank": 79,
+      "rank": 78,
       "player": "Oleksandra Oliynykova"
     },
     {
-      "rank": 80,
+      "rank": 79,
       "player": "Mananchaya Sawangkaew"
     },
     {
-      "rank": 81,
+      "rank": 80,
       "player": "Katie Volynets"
     },
     {
-      "rank": 82,
+      "rank": 81,
       "player": "Jaqueline Cristian"
     },
     {
-      "rank": 83,
+      "rank": 82,
       "player": "Xiyu Wang"
+    },
+    {
+      "rank": 83,
+      "player": "Antonia Ruzic"
     },
     {
       "rank": 84,
@@ -341,11 +341,11 @@
     },
     {
       "rank": 85,
-      "player": "Harriet Dart"
+      "player": "Tereza Valentova"
     },
     {
       "rank": 86,
-      "player": "Tereza Valentova"
+      "player": "Harriet Dart"
     },
     {
       "rank": 87,
@@ -381,11 +381,11 @@
     },
     {
       "rank": 95,
-      "player": "Fiona Ferro"
+      "player": "Shuai Zhang"
     },
     {
       "rank": 96,
-      "player": "Petra Marcinko"
+      "player": "Fiona Ferro"
     },
     {
       "rank": 97,
@@ -409,59 +409,59 @@
     },
     {
       "rank": 102,
-      "player": "Leolia Jeanjean"
-    },
-    {
-      "rank": 103,
       "player": "Leyre Romero Gormaz"
     },
     {
-      "rank": 104,
-      "player": "Shuai Zhang"
-    },
-    {
-      "rank": 105,
+      "rank": 103,
       "player": "Panna Udvardy"
     },
     {
-      "rank": 106,
+      "rank": 104,
       "player": "Solana Sierra"
     },
     {
-      "rank": 107,
+      "rank": 105,
       "player": "Kristina Liutova"
     },
     {
-      "rank": 108,
+      "rank": 106,
+      "player": "Leolia Jeanjean"
+    },
+    {
+      "rank": 107,
       "player": "Emma Raducanu"
     },
     {
-      "rank": 109,
+      "rank": 108,
       "player": "Mccartney Kessler"
     },
     {
-      "rank": 110,
-      "player": "Laura Samson"
+      "rank": 109,
+      "player": "Petra Marcinko"
     },
     {
-      "rank": 111,
+      "rank": 110,
       "player": "Lucrezia Stefanini"
     },
     {
-      "rank": 112,
-      "player": "Noma Noha Akugue"
-    },
-    {
-      "rank": 113,
+      "rank": 111,
       "player": "Hanne Vandewinkel"
     },
     {
-      "rank": 114,
+      "rank": 112,
       "player": "Julia Grabher"
     },
     {
-      "rank": 115,
+      "rank": 113,
       "player": "Renata Zarazua"
+    },
+    {
+      "rank": 114,
+      "player": "Laura Samson"
+    },
+    {
+      "rank": 115,
+      "player": "Lisa Pigato"
     },
     {
       "rank": 116,
@@ -469,11 +469,11 @@
     },
     {
       "rank": 117,
-      "player": "Lisa Pigato"
+      "player": "Katarzyna Kawa"
     },
     {
       "rank": 118,
-      "player": "Katarzyna Kawa"
+      "player": "Noma Noha Akugue"
     },
     {
       "rank": 119,
@@ -481,11 +481,11 @@
     },
     {
       "rank": 120,
-      "player": "Veronika Podrez"
+      "player": "Tatiana Prozorova"
     },
     {
       "rank": 121,
-      "player": "Tatiana Prozorova"
+      "player": "Veronika Podrez"
     },
     {
       "rank": 122,
@@ -497,7 +497,7 @@
     },
     {
       "rank": 124,
-      "player": "Elvina Kalieva"
+      "player": "Clara Burel"
     },
     {
       "rank": 125,
@@ -509,35 +509,35 @@
     },
     {
       "rank": 127,
-      "player": "Mary Stoiana"
+      "player": "Elvina Kalieva"
     },
     {
       "rank": 128,
-      "player": "Elizara Yaneva"
+      "player": "Mary Stoiana"
     },
     {
       "rank": 129,
-      "player": "Lucia Bronzetti"
+      "player": "Elizara Yaneva"
     },
     {
       "rank": 130,
-      "player": "Marina Bassols Ribera"
-    },
-    {
-      "rank": 131,
-      "player": "Dominika Salkova"
-    },
-    {
-      "rank": 132,
       "player": "Julia Riera"
     },
     {
+      "rank": 131,
+      "player": "Lucia Bronzetti"
+    },
+    {
+      "rank": 132,
+      "player": "Elsa Jacquemot"
+    },
+    {
       "rank": 133,
-      "player": "Rebeka Masarova"
+      "player": "Marina Bassols Ribera"
     },
     {
       "rank": 134,
-      "player": "Elsa Jacquemot"
+      "player": "Rebeka Masarova"
     },
     {
       "rank": 135,
@@ -549,67 +549,67 @@
     },
     {
       "rank": 137,
-      "player": "Joanna Garland"
+      "player": "Dominika Salkova"
     },
     {
       "rank": 138,
-      "player": "Andrea Lazaro Garcia"
+      "player": "Joanna Garland"
     },
     {
       "rank": 139,
-      "player": "Katie Swan"
+      "player": "Andrea Lazaro Garcia"
     },
     {
       "rank": 140,
-      "player": "Simona Waltert"
+      "player": "Katie Swan"
     },
     {
       "rank": 141,
-      "player": "Veronika Erjavec"
-    },
-    {
-      "rank": 142,
-      "player": "Jeline Vandromme"
-    },
-    {
-      "rank": 143,
-      "player": "Alice Tubello"
-    },
-    {
-      "rank": 144,
-      "player": "Carol Lee"
-    },
-    {
-      "rank": 145,
-      "player": "Han Shi"
-    },
-    {
-      "rank": 146,
-      "player": "Emerson Jones"
-    },
-    {
-      "rank": 147,
-      "player": "Martyna Kubka"
-    },
-    {
-      "rank": 148,
-      "player": "Tamara Zidansek"
-    },
-    {
-      "rank": 149,
-      "player": "Ajla Tomljanovic"
-    },
-    {
-      "rank": 150,
       "player": "Teodora Kostovic"
     },
     {
+      "rank": 142,
+      "player": "Simona Waltert"
+    },
+    {
+      "rank": 143,
+      "player": "Jeline Vandromme"
+    },
+    {
+      "rank": 144,
+      "player": "Alice Tubello"
+    },
+    {
+      "rank": 145,
+      "player": "Carol Lee"
+    },
+    {
+      "rank": 146,
+      "player": "Darja Semenistaja"
+    },
+    {
+      "rank": 147,
+      "player": "Han Shi"
+    },
+    {
+      "rank": 148,
+      "player": "Emerson Jones"
+    },
+    {
+      "rank": 149,
+      "player": "Veronika Erjavec"
+    },
+    {
+      "rank": 150,
+      "player": "Tamara Zidansek"
+    },
+    {
       "rank": 151,
-      "player": "Himeno Sakatsume"
+      "player": "Ajla Tomljanovic"
     },
     {
       "rank": 152,
-      "player": "Clara Burel"
+      "player": "Himeno Sakatsume"
     },
     {
       "rank": 153,
@@ -649,23 +649,23 @@
     },
     {
       "rank": 162,
-      "player": "Tyra Grant"
+      "player": "Martyna Kubka"
     },
     {
       "rank": 163,
-      "player": "Gabriela Knutson"
+      "player": "Tyra Grant"
     },
     {
       "rank": 164,
-      "player": "Darja Semenistaja"
+      "player": "Gabriela Knutson"
     },
     {
       "rank": 165,
-      "player": "Susan Bandecchi"
+      "player": "Aliona Falei"
     },
     {
       "rank": 166,
-      "player": "Linda Fruhvirtova"
+      "player": "Susan Bandecchi"
     },
     {
       "rank": 167,
@@ -673,27 +673,27 @@
     },
     {
       "rank": 168,
-      "player": "Polina Iatcenko"
-    },
-    {
-      "rank": 169,
       "player": "Anastasiya Soboleva"
     },
     {
-      "rank": 170,
+      "rank": 169,
       "player": "Akasha Urhobo"
     },
     {
-      "rank": 171,
+      "rank": 170,
       "player": "Sofia Costoulas"
     },
     {
-      "rank": 172,
+      "rank": 171,
       "player": "Emiliana Arango"
     },
     {
-      "rank": 173,
+      "rank": 172,
       "player": "Nadia Podoroska"
+    },
+    {
+      "rank": 173,
+      "player": "Linda Fruhvirtova"
     },
     {
       "rank": 174,
@@ -701,91 +701,91 @@
     },
     {
       "rank": 175,
-      "player": "Vendula Valdmannova"
-    },
-    {
-      "rank": 176,
       "player": "Madison Brengle"
     },
     {
+      "rank": 176,
+      "player": "Polina Iatcenko"
+    },
+    {
       "rank": 177,
-      "player": "Storm Hunter"
+      "player": "Vendula Valdmannova"
     },
     {
       "rank": 178,
-      "player": "Irene Burillo"
+      "player": "Storm Hunter"
     },
     {
       "rank": 179,
-      "player": "Mia Ristic"
+      "player": "Irene Burillo"
     },
     {
       "rank": 180,
-      "player": "Reese Brantmeier"
+      "player": "Mia Ristic"
     },
     {
       "rank": 181,
-      "player": "Darya Astakhova"
+      "player": "Reese Brantmeier"
     },
     {
       "rank": 182,
-      "player": "Sara Sorribes Tormo"
+      "player": "Darya Astakhova"
     },
     {
       "rank": 183,
-      "player": "Polona Hercog"
+      "player": "Sara Sorribes Tormo"
     },
     {
       "rank": 184,
-      "player": "Caroline Dolehide"
-    },
-    {
-      "rank": 185,
-      "player": "Jazmin Ortenzi"
-    },
-    {
-      "rank": 186,
-      "player": "Ekaterine Gorgodze"
-    },
-    {
-      "rank": 187,
-      "player": "Sofia Kenin"
-    },
-    {
-      "rank": 188,
-      "player": "Alevtina Ibragimova"
-    },
-    {
-      "rank": 189,
       "player": "Elena Pridankina"
     },
     {
-      "rank": 190,
-      "player": "Elizabeth Mandlik"
-    },
-    {
-      "rank": 191,
-      "player": "Barbora Palicova"
-    },
-    {
-      "rank": 192,
-      "player": "Laura Siegemund"
-    },
-    {
-      "rank": 193,
-      "player": "Ane Mintegi Del Olmo"
-    },
-    {
-      "rank": 194,
+      "rank": 185,
       "player": "Greet Minnen"
     },
     {
+      "rank": 186,
+      "player": "Nuria Brancaccio"
+    },
+    {
+      "rank": 187,
+      "player": "Caroline Dolehide"
+    },
+    {
+      "rank": 188,
+      "player": "Jazmin Ortenzi"
+    },
+    {
+      "rank": 189,
+      "player": "Ipek Oz"
+    },
+    {
+      "rank": 190,
+      "player": "Ekaterine Gorgodze"
+    },
+    {
+      "rank": 191,
+      "player": "Sofia Kenin"
+    },
+    {
+      "rank": 192,
+      "player": "Elizabeth Mandlik"
+    },
+    {
+      "rank": 193,
+      "player": "Laura Siegemund"
+    },
+    {
+      "rank": 194,
+      "player": "Ane Mintegi Del Olmo"
+    },
+    {
       "rank": 195,
-      "player": "Luisina Giovannini"
+      "player": "Francesca Curmi"
     },
     {
       "rank": 196,
-      "player": "Francesca Curmi"
+      "player": "Barbora Palicova"
     },
     {
       "rank": 197,
@@ -793,7 +793,7 @@
     },
     {
       "rank": 198,
-      "player": "Mona Barthel"
+      "player": "Alevtina Ibragimova"
     },
     {
       "rank": 199,
@@ -801,99 +801,99 @@
     },
     {
       "rank": 200,
-      "player": "Aliona Falei"
-    },
-    {
-      "rank": 201,
-      "player": "Alicia Dudeney"
-    },
-    {
-      "rank": 202,
-      "player": "Sofya Lansere"
-    },
-    {
-      "rank": 203,
       "player": "Julieta Pareja"
     },
     {
-      "rank": 204,
-      "player": "Samira de Stefano"
-    },
-    {
-      "rank": 205,
+      "rank": 201,
       "player": "Julia Avdeeva"
     },
     {
-      "rank": 206,
+      "rank": 202,
+      "player": "Alicia Dudeney"
+    },
+    {
+      "rank": 203,
       "player": "Eva Vedder"
     },
     {
-      "rank": 207,
+      "rank": 204,
       "player": "Zhuoxuan Bai"
     },
     {
-      "rank": 208,
+      "rank": 205,
       "player": "Nao Hibino"
     },
     {
-      "rank": 209,
+      "rank": 206,
+      "player": "Samira de Stefano"
+    },
+    {
+      "rank": 207,
       "player": "Hayu Kinoshita"
     },
     {
-      "rank": 210,
+      "rank": 208,
       "player": "Ye-Xin Ma"
     },
     {
-      "rank": 211,
+      "rank": 209,
       "player": "Fiona Crawley"
     },
     {
-      "rank": 212,
+      "rank": 210,
       "player": "Yeon Woo Ku"
     },
     {
-      "rank": 213,
-      "player": "Nuria Brancaccio"
+      "rank": 211,
+      "player": "Mona Barthel"
     },
     {
-      "rank": 214,
+      "rank": 212,
       "player": "Alicia Herrero Linana"
     },
     {
-      "rank": 215,
+      "rank": 213,
       "player": "Kyoka Okamura"
     },
     {
-      "rank": 216,
+      "rank": 214,
       "player": "Hanyu Guo"
     },
     {
-      "rank": 217,
+      "rank": 215,
       "player": "Harmony Tan"
     },
     {
-      "rank": 218,
+      "rank": 216,
       "player": "Victoria Jimenez Kasintseva"
     },
     {
-      "rank": 219,
+      "rank": 217,
       "player": "Xiaodi You"
     },
     {
+      "rank": 218,
+      "player": "Sofya Lansere"
+    },
+    {
+      "rank": 219,
+      "player": "Iryna Shymanovich"
+    },
+    {
       "rank": 220,
-      "player": "Katherine Sebov"
+      "player": "Martha Matoula"
     },
     {
       "rank": 221,
-      "player": "Anastasia Gasanova"
+      "player": "Katherine Sebov"
     },
     {
       "rank": 222,
-      "player": "Angela Fita Boluda"
+      "player": "Anastasia Gasanova"
     },
     {
       "rank": 223,
-      "player": "Celine Naef"
+      "player": "Angela Fita Boluda"
     },
     {
       "rank": 224,
@@ -901,31 +901,31 @@
     },
     {
       "rank": 225,
-      "player": "Erika Andreeva"
+      "player": "Federica Urgesi"
     },
     {
       "rank": 226,
-      "player": "Justina Mikulskyte"
+      "player": "Erika Andreeva"
     },
     {
       "rank": 227,
-      "player": "Iryna Shymanovich"
-    },
-    {
-      "rank": 228,
-      "player": "Xinyu Gao"
-    },
-    {
-      "rank": 229,
       "player": "Kajsa Rinaldo Persson"
     },
     {
-      "rank": 230,
+      "rank": 228,
       "player": "Whitney Osuigwe"
     },
     {
-      "rank": 231,
+      "rank": 229,
       "player": "Varvara Gracheva"
+    },
+    {
+      "rank": 230,
+      "player": "Justina Mikulskyte"
+    },
+    {
+      "rank": 231,
+      "player": "Laura Pigossi"
     },
     {
       "rank": 232,
@@ -933,103 +933,103 @@
     },
     {
       "rank": 233,
-      "player": "Varvara Lepchenko"
-    },
-    {
-      "rank": 234,
       "player": "Maria Carle"
     },
     {
-      "rank": 235,
+      "rank": 234,
       "player": "Yuki Naito"
     },
     {
-      "rank": 236,
-      "player": "Despina Papamichail"
-    },
-    {
-      "rank": 237,
+      "rank": 235,
       "player": "Hannah Klugman"
     },
     {
-      "rank": 238,
+      "rank": 236,
+      "player": "Celine Naef"
+    },
+    {
+      "rank": 237,
       "player": "Berfu Cengiz"
     },
     {
-      "rank": 239,
+      "rank": 238,
       "player": "Viktoria Hruncakova"
     },
     {
-      "rank": 240,
+      "rank": 239,
       "player": "Xinxin Yao"
     },
     {
+      "rank": 240,
+      "player": "Luisina Giovannini"
+    },
+    {
       "rank": 241,
-      "player": "Matilde Jorge"
-    },
-    {
-      "rank": 242,
-      "player": "Valentina Ryser"
-    },
-    {
-      "rank": 243,
-      "player": "Noemi Basiletti"
-    },
-    {
-      "rank": 244,
-      "player": "Malaika Rapolu"
-    },
-    {
-      "rank": 245,
-      "player": "Anna-Lena Friedsam"
-    },
-    {
-      "rank": 246,
-      "player": "Vivian Wolff"
-    },
-    {
-      "rank": 247,
-      "player": "Alisa Oktiabreva"
-    },
-    {
-      "rank": 248,
-      "player": "Yasmine Kabbaj"
-    },
-    {
-      "rank": 249,
-      "player": "Lucie Havlickova"
-    },
-    {
-      "rank": 250,
-      "player": "Katarina Zavatska"
-    },
-    {
-      "rank": 251,
-      "player": "Francisca Jorge"
-    },
-    {
-      "rank": 252,
-      "player": "Sara Saito"
-    },
-    {
-      "rank": 253,
-      "player": "Anouk Koevermans"
-    },
-    {
-      "rank": 254,
-      "player": "Federica Urgesi"
-    },
-    {
-      "rank": 255,
-      "player": "Laura Pigossi"
-    },
-    {
-      "rank": 256,
       "player": "Weronika Falkowska"
     },
     {
-      "rank": 257,
+      "rank": 242,
+      "player": "Noemi Basiletti"
+    },
+    {
+      "rank": 243,
+      "player": "Malaika Rapolu"
+    },
+    {
+      "rank": 244,
+      "player": "Vivian Wolff"
+    },
+    {
+      "rank": 245,
+      "player": "Valentina Ryser"
+    },
+    {
+      "rank": 246,
+      "player": "Varvara Lepchenko"
+    },
+    {
+      "rank": 247,
+      "player": "Katarina Zavatska"
+    },
+    {
+      "rank": 248,
+      "player": "Alisa Oktiabreva"
+    },
+    {
+      "rank": 249,
+      "player": "Matilde Jorge"
+    },
+    {
+      "rank": 250,
+      "player": "Yasmine Kabbaj"
+    },
+    {
+      "rank": 251,
+      "player": "Lucie Havlickova"
+    },
+    {
+      "rank": 252,
+      "player": "Polona Hercog"
+    },
+    {
+      "rank": 253,
+      "player": "Francisca Jorge"
+    },
+    {
+      "rank": 254,
+      "player": "Xinyu Gao"
+    },
+    {
+      "rank": 255,
+      "player": "Anouk Koevermans"
+    },
+    {
+      "rank": 256,
       "player": "Oceane Dodin"
+    },
+    {
+      "rank": 257,
+      "player": "Sara Saito"
     },
     {
       "rank": 258,
@@ -1037,31 +1037,31 @@
     },
     {
       "rank": 259,
-      "player": "Ipek Oz"
-    },
-    {
-      "rank": 260,
       "player": "Hiromi Abe"
     },
     {
-      "rank": 261,
-      "player": "Linda Klimovicova"
-    },
-    {
-      "rank": 262,
+      "rank": 260,
       "player": "Lois Boisson"
     },
     {
-      "rank": 263,
+      "rank": 261,
       "player": "Arantxa Rus"
     },
     {
-      "rank": 264,
+      "rank": 262,
       "player": "Joelle Steur"
     },
     {
-      "rank": 265,
+      "rank": 263,
       "player": "Lin Zhu"
+    },
+    {
+      "rank": 264,
+      "player": "Giorgia Pedone"
+    },
+    {
+      "rank": 265,
+      "player": "Despina Papamichail"
     },
     {
       "rank": 266,
@@ -1069,7 +1069,7 @@
     },
     {
       "rank": 267,
-      "player": "Caijsa Hennemann"
+      "player": "Aurora Zantedeschi"
     },
     {
       "rank": 268,
@@ -1077,27 +1077,27 @@
     },
     {
       "rank": 269,
-      "player": "Martha Matoula"
+      "player": "Caijsa Hennemann"
     },
     {
       "rank": 270,
-      "player": "Ariana Geerlings"
+      "player": "Linda Klimovicova"
     },
     {
       "rank": 271,
-      "player": "Lola Radivojevic"
+      "player": "Ariana Geerlings"
     },
     {
       "rank": 272,
-      "player": "Giorgia Pedone"
+      "player": "Lola Radivojevic"
     },
     {
       "rank": 273,
-      "player": "Aurora Zantedeschi"
+      "player": "Jessika Ponchet"
     },
     {
       "rank": 274,
-      "player": "Daria Egorova"
+      "player": "Anna-Lena Friedsam"
     },
     {
       "rank": 275,
@@ -1105,63 +1105,63 @@
     },
     {
       "rank": 276,
-      "player": "Jessika Ponchet"
+      "player": "Daria Egorova"
     },
     {
       "rank": 277,
-      "player": "Carolyn Ansari"
-    },
-    {
-      "rank": 278,
-      "player": "Han-na Chang"
-    },
-    {
-      "rank": 279,
-      "player": "Dayeon Back"
-    },
-    {
-      "rank": 280,
-      "player": "Martina Trevisan"
-    },
-    {
-      "rank": 281,
-      "player": "Gina Feistel"
-    },
-    {
-      "rank": 282,
-      "player": "Vera Zvonareva"
-    },
-    {
-      "rank": 283,
-      "player": "Cadence Brace"
-    },
-    {
-      "rank": 284,
-      "player": "Yufei Ren"
-    },
-    {
-      "rank": 285,
-      "player": "Alena Kovackova"
-    },
-    {
-      "rank": 286,
-      "player": "Mika Stojsavljevic"
-    },
-    {
-      "rank": 287,
-      "player": "Lea Ma"
-    },
-    {
-      "rank": 288,
-      "player": "Ena Koike"
-    },
-    {
-      "rank": 289,
       "player": "Carolina Alves"
     },
     {
-      "rank": 290,
+      "rank": 278,
       "player": "Lisa Zaar"
+    },
+    {
+      "rank": 279,
+      "player": "Han-na Chang"
+    },
+    {
+      "rank": 280,
+      "player": "Valeriya Strakhova"
+    },
+    {
+      "rank": 281,
+      "player": "Dayeon Back"
+    },
+    {
+      "rank": 282,
+      "player": "Mina Hodzic"
+    },
+    {
+      "rank": 283,
+      "player": "Martina Trevisan"
+    },
+    {
+      "rank": 284,
+      "player": "Gina Feistel"
+    },
+    {
+      "rank": 285,
+      "player": "Cadence Brace"
+    },
+    {
+      "rank": 286,
+      "player": "Yufei Ren"
+    },
+    {
+      "rank": 287,
+      "player": "Alena Kovackova"
+    },
+    {
+      "rank": 288,
+      "player": "Lea Ma"
+    },
+    {
+      "rank": 289,
+      "player": "Ena Koike"
+    },
+    {
+      "rank": 290,
+      "player": "Anastasia Zolotareva"
     },
     {
       "rank": 291,
@@ -1169,15 +1169,15 @@
     },
     {
       "rank": 292,
-      "player": "Julie Struplova"
-    },
-    {
-      "rank": 293,
       "player": "Savannah Broadus"
     },
     {
-      "rank": 294,
+      "rank": 293,
       "player": "Haruka Kaji"
+    },
+    {
+      "rank": 294,
+      "player": "Mariam Bolkvadze"
     },
     {
       "rank": 295,
@@ -1185,243 +1185,243 @@
     },
     {
       "rank": 296,
-      "player": "Caroline Werner"
-    },
-    {
-      "rank": 297,
-      "player": "Daria Khomutsianskaya"
-    },
-    {
-      "rank": 298,
       "player": "Lucciana Perez Alarcon"
     },
     {
-      "rank": 299,
-      "player": "Mariam Bolkvadze"
-    },
-    {
-      "rank": 300,
+      "rank": 297,
       "player": "Anastasia Kulikova"
     },
     {
-      "rank": 301,
+      "rank": 298,
+      "player": "Caroline Werner"
+    },
+    {
+      "rank": 299,
       "player": "Lizette Cabrera"
     },
     {
-      "rank": 302,
-      "player": "Valeriya Strakhova"
-    },
-    {
-      "rank": 303,
+      "rank": 300,
       "player": "Lea Boskovic"
     },
     {
-      "rank": 304,
+      "rank": 301,
       "player": "Katarina Kuzmova"
     },
     {
-      "rank": 305,
+      "rank": 302,
       "player": "Elena Malygina"
     },
     {
-      "rank": 306,
+      "rank": 303,
       "player": "Britt Du Pree"
     },
     {
-      "rank": 307,
-      "player": "Mina Hodzic"
+      "rank": 304,
+      "player": "Daria Khomutsianskaya"
     },
     {
-      "rank": 308,
-      "player": "Mei Yamaguchi"
-    },
-    {
-      "rank": 309,
+      "rank": 305,
       "player": "Zongyu Li"
     },
     {
-      "rank": 310,
+      "rank": 306,
       "player": "Elena Micic"
     },
     {
-      "rank": 311,
+      "rank": 307,
       "player": "Vaishnavi Adkar"
     },
     {
-      "rank": 312,
+      "rank": 308,
       "player": "Weronika Ewald"
     },
     {
-      "rank": 313,
+      "rank": 309,
+      "player": "Mei Yamaguchi"
+    },
+    {
+      "rank": 310,
       "player": "Fangran Tian"
     },
     {
-      "rank": 314,
+      "rank": 311,
+      "player": "Carolyn Ansari"
+    },
+    {
+      "rank": 312,
+      "player": "Julie Struplova"
+    },
+    {
+      "rank": 313,
       "player": "Lidia Encheva"
     },
     {
-      "rank": 315,
+      "rank": 314,
       "player": "Kylie Collins"
     },
     {
-      "rank": 316,
+      "rank": 315,
       "player": "Sakura Hosogi"
     },
     {
-      "rank": 317,
-      "player": "Tereza Martincova"
-    },
-    {
-      "rank": 318,
+      "rank": 316,
       "player": "Martina Capurro Taborda"
     },
     {
-      "rank": 319,
+      "rank": 317,
       "player": "Elena Ruxandra Bertea"
     },
     {
-      "rank": 320,
+      "rank": 318,
       "player": "Ana Sofia Sanchez"
     },
     {
-      "rank": 321,
+      "rank": 319,
       "player": "Ella Mcdonald"
     },
     {
-      "rank": 322,
-      "player": "Anastasia Zolotareva"
-    },
-    {
-      "rank": 323,
+      "rank": 320,
       "player": "Xinran Sun"
     },
     {
-      "rank": 324,
-      "player": "Heather Watson"
-    },
-    {
-      "rank": 325,
-      "player": "Madison Sieg"
-    },
-    {
-      "rank": 326,
-      "player": "Victoria Bosio"
-    },
-    {
-      "rank": 327,
-      "player": "Jenny Lim"
-    },
-    {
-      "rank": 328,
-      "player": "Rada Zolotareva"
-    },
-    {
-      "rank": 329,
-      "player": "Elena Milovanovic"
-    },
-    {
-      "rank": 330,
-      "player": "Zuzanna Pawlikowska"
-    },
-    {
-      "rank": 331,
-      "player": "Chloe Paquet"
-    },
-    {
-      "rank": 332,
-      "player": "Sohyun Park"
-    },
-    {
-      "rank": 333,
-      "player": "Viktoria Morvayova"
-    },
-    {
-      "rank": 334,
-      "player": "Alessandra Mazzola"
-    },
-    {
-      "rank": 335,
-      "player": "Selena Janicijevic"
-    },
-    {
-      "rank": 336,
-      "player": "Angelina Voloshchuk"
-    },
-    {
-      "rank": 337,
-      "player": "Manon Leonard"
-    },
-    {
-      "rank": 338,
-      "player": "Maria Teixido Garcia"
-    },
-    {
-      "rank": 339,
-      "player": "Anastasia Tikhonova"
-    },
-    {
-      "rank": 340,
-      "player": "Rina Saigo"
-    },
-    {
-      "rank": 341,
-      "player": "Varvara Panshina"
-    },
-    {
-      "rank": 342,
-      "player": "Julia Stusek"
-    },
-    {
-      "rank": 343,
-      "player": "Ksenia Zaytseva"
-    },
-    {
-      "rank": 344,
-      "player": "Ariana Arseneault"
-    },
-    {
-      "rank": 345,
-      "player": "Amandine Monnot"
-    },
-    {
-      "rank": 346,
-      "player": "En-shuo Liang"
-    },
-    {
-      "rank": 347,
+      "rank": 321,
       "player": "Raluca Serban"
     },
     {
-      "rank": 348,
+      "rank": 322,
+      "player": "Heather Watson"
+    },
+    {
+      "rank": 323,
+      "player": "Madison Sieg"
+    },
+    {
+      "rank": 324,
+      "player": "Victoria Bosio"
+    },
+    {
+      "rank": 325,
+      "player": "Jenny Lim"
+    },
+    {
+      "rank": 326,
+      "player": "Mika Stojsavljevic"
+    },
+    {
+      "rank": 327,
+      "player": "Rada Zolotareva"
+    },
+    {
+      "rank": 328,
+      "player": "Elena Milovanovic"
+    },
+    {
+      "rank": 329,
+      "player": "Zuzanna Pawlikowska"
+    },
+    {
+      "rank": 330,
+      "player": "Sohyun Park"
+    },
+    {
+      "rank": 331,
+      "player": "Diletta Cherubini"
+    },
+    {
+      "rank": 332,
+      "player": "Viktoria Morvayova"
+    },
+    {
+      "rank": 333,
+      "player": "Tereza Martincova"
+    },
+    {
+      "rank": 334,
       "player": "Carlota Martinez Cirez"
     },
     {
-      "rank": 349,
-      "player": "Sofia Johnson"
+      "rank": 335,
+      "player": "Manon Leonard"
     },
     {
-      "rank": 350,
-      "player": "Yujia Huang"
+      "rank": 336,
+      "player": "Maria Teixido Garcia"
     },
     {
-      "rank": 351,
-      "player": "Sada Nahimana"
+      "rank": 337,
+      "player": "Anastasia Tikhonova"
     },
     {
-      "rank": 352,
-      "player": "Ruth Roura Llaverias"
+      "rank": 338,
+      "player": "Aneta Laboutkova"
     },
     {
-      "rank": 353,
-      "player": "Yelyzaveta Kotliar"
+      "rank": 339,
+      "player": "Angelina Voloshchuk"
     },
     {
-      "rank": 354,
+      "rank": 340,
       "player": "Gabriela Ce"
     },
     {
-      "rank": 355,
+      "rank": 341,
+      "player": "Rina Saigo"
+    },
+    {
+      "rank": 342,
+      "player": "Alessandra Mazzola"
+    },
+    {
+      "rank": 343,
+      "player": "Ariana Arseneault"
+    },
+    {
+      "rank": 344,
+      "player": "Varvara Panshina"
+    },
+    {
+      "rank": 345,
+      "player": "Julia Stusek"
+    },
+    {
+      "rank": 346,
+      "player": "Ksenia Zaytseva"
+    },
+    {
+      "rank": 347,
+      "player": "En-shuo Liang"
+    },
+    {
+      "rank": 348,
+      "player": "Sofia Johnson"
+    },
+    {
+      "rank": 349,
+      "player": "Yujia Huang"
+    },
+    {
+      "rank": 350,
+      "player": "Chloe Paquet"
+    },
+    {
+      "rank": 351,
+      "player": "Ruth Roura Llaverias"
+    },
+    {
+      "rank": 352,
+      "player": "Selena Janicijevic"
+    },
+    {
+      "rank": 353,
       "player": "Margaux Rouvroy"
+    },
+    {
+      "rank": 354,
+      "player": "Miriana Tona"
+    },
+    {
+      "rank": 355,
+      "player": "Yelyzaveta Kotliar"
     },
     {
       "rank": 356,
@@ -1433,19 +1433,19 @@
     },
     {
       "rank": 358,
-      "player": "Olivia Gadecki"
-    },
-    {
-      "rank": 359,
       "player": "Naiktha Bains"
     },
     {
+      "rank": 359,
+      "player": "Olivia Gadecki"
+    },
+    {
       "rank": 360,
-      "player": "Diletta Cherubini"
+      "player": "Zhibek Kulambayeva"
     },
     {
       "rank": 361,
-      "player": "Mell Reasco Gonzalez"
+      "player": "Vera Zvonareva"
     },
     {
       "rank": 362,
@@ -1453,47 +1453,47 @@
     },
     {
       "rank": 363,
-      "player": "Loes Ebeling Koning"
-    },
-    {
-      "rank": 364,
-      "player": "Jessica Pieri"
-    },
-    {
-      "rank": 365,
-      "player": "Lucie Nguyen Tan"
-    },
-    {
-      "rank": 366,
-      "player": "Jiajing Lu"
-    },
-    {
-      "rank": 367,
       "player": "Lucia Cortez Llorca"
     },
     {
+      "rank": 364,
+      "player": "Loes Ebeling Koning"
+    },
+    {
+      "rank": 365,
+      "player": "Jessica Pieri"
+    },
+    {
+      "rank": 366,
+      "player": "Lucie Nguyen Tan"
+    },
+    {
+      "rank": 367,
+      "player": "Jiajing Lu"
+    },
+    {
       "rank": 368,
-      "player": "Miriam Bulgaru"
+      "player": "Amandine Monnot"
     },
     {
       "rank": 369,
-      "player": "Valentina Steiner"
+      "player": "Miriam Bulgaru"
     },
     {
       "rank": 370,
-      "player": "Alina Granwehr"
+      "player": "Marie Vogt"
     },
     {
       "rank": 371,
-      "player": "Francesca Pace"
+      "player": "Sada Nahimana"
     },
     {
       "rank": 372,
-      "player": "Luna Vujovic"
+      "player": "Valentina Steiner"
     },
     {
       "rank": 373,
-      "player": "Miriana Tona"
+      "player": "Francesca Pace"
     },
     {
       "rank": 374,
@@ -1505,67 +1505,67 @@
     },
     {
       "rank": 376,
-      "player": "Katrina Scott"
-    },
-    {
-      "rank": 377,
-      "player": "Chengyiyi Yuan"
-    },
-    {
-      "rank": 378,
-      "player": "Zhibek Kulambayeva"
-    },
-    {
-      "rank": 379,
-      "player": "Kristiana Sidorova"
-    },
-    {
-      "rank": 380,
-      "player": "Denisa Zoldakova"
-    },
-    {
-      "rank": 381,
-      "player": "Aneta Laboutkova"
-    },
-    {
-      "rank": 382,
-      "player": "Iva Primorac"
-    },
-    {
-      "rank": 383,
       "player": "Lina Gjorcheska"
     },
     {
-      "rank": 384,
-      "player": "Emily Appleton"
+      "rank": 377,
+      "player": "Katrina Scott"
     },
     {
-      "rank": 385,
+      "rank": 378,
+      "player": "Chengyiyi Yuan"
+    },
+    {
+      "rank": 379,
+      "player": "Alina Granwehr"
+    },
+    {
+      "rank": 380,
       "player": "Dalila Spiteri"
     },
     {
+      "rank": 381,
+      "player": "Kristiana Sidorova"
+    },
+    {
+      "rank": 382,
+      "player": "Mell Reasco Gonzalez"
+    },
+    {
+      "rank": 383,
+      "player": "Denisa Zoldakova"
+    },
+    {
+      "rank": 384,
+      "player": "Charo Esquiva Banuls"
+    },
+    {
+      "rank": 385,
+      "player": "Iva Primorac"
+    },
+    {
       "rank": 386,
-      "player": "Amelia Rajecki"
+      "player": "Luna Vujovic"
     },
     {
       "rank": 387,
-      "player": "Lea Nilsson"
+      "player": "Emily Appleton"
     },
     {
       "rank": 388,
-      "player": "Lulu Sun"
+      "player": "Amelia Rajecki"
     },
     {
       "rank": 389,
-      "player": "Viktoriya Tomova"
+      "player": "Lea Nilsson"
     },
     {
       "rank": 390,
-      "player": "Yidi Yang"
+      "player": "Lulu Sun"
     },
     {
       "rank": 391,
-      "player": "Martina Colmegna"
+      "player": "Viktoriya Tomova"
     },
     {
       "rank": 392,
@@ -1573,111 +1573,111 @@
     },
     {
       "rank": 393,
-      "player": "Vaidehi Chaudhari"
+      "player": "Yidi Yang"
     },
     {
       "rank": 394,
-      "player": "Lan Mi"
-    },
-    {
-      "rank": 395,
-      "player": "Hina Inoue"
-    },
-    {
-      "rank": 396,
-      "player": "Diana Martynov"
-    },
-    {
-      "rank": 397,
-      "player": "Dalila Jakupovic"
-    },
-    {
-      "rank": 398,
-      "player": "Radka Zelnickova"
-    },
-    {
-      "rank": 399,
-      "player": "Olga Danilovic"
-    },
-    {
-      "rank": 400,
-      "player": "Tiphanie Lemaitre"
-    },
-    {
-      "rank": 401,
-      "player": "Alina Shcherbinina"
-    },
-    {
-      "rank": 402,
-      "player": "Emma Lene"
-    },
-    {
-      "rank": 403,
-      "player": "Naho Sato"
-    },
-    {
-      "rank": 404,
-      "player": "Valentina Ivanov"
-    },
-    {
-      "rank": 405,
-      "player": "Beatrise Zeltina"
-    },
-    {
-      "rank": 406,
-      "player": "Sijia Wei"
-    },
-    {
-      "rank": 407,
-      "player": "Eva Bennemann"
-    },
-    {
-      "rank": 408,
-      "player": "Hibah Shaikh"
-    },
-    {
-      "rank": 409,
-      "player": "Kira Pavlova"
-    },
-    {
-      "rank": 410,
-      "player": "Isabella Shinikova"
-    },
-    {
-      "rank": 411,
-      "player": "Sonja Zhiyenbayeva"
-    },
-    {
-      "rank": 412,
-      "player": "Mio Mushika"
-    },
-    {
-      "rank": 413,
-      "player": "Stephanie Visscher"
-    },
-    {
-      "rank": 414,
-      "player": "Charo Esquiva Banuls"
-    },
-    {
-      "rank": 415,
-      "player": "Miho Kuramochi"
-    },
-    {
-      "rank": 416,
-      "player": "Valentini Grammatikopoulou"
-    },
-    {
-      "rank": 417,
       "player": "Priska Nugroho"
     },
     {
+      "rank": 395,
+      "player": "Vaidehi Chaudhari"
+    },
+    {
+      "rank": 396,
+      "player": "Lan Mi"
+    },
+    {
+      "rank": 397,
+      "player": "Hina Inoue"
+    },
+    {
+      "rank": 398,
+      "player": "Diana Martynov"
+    },
+    {
+      "rank": 399,
+      "player": "Hibah Shaikh"
+    },
+    {
+      "rank": 400,
+      "player": "Dalila Jakupovic"
+    },
+    {
+      "rank": 401,
+      "player": "Radka Zelnickova"
+    },
+    {
+      "rank": 402,
+      "player": "Olga Danilovic"
+    },
+    {
+      "rank": 403,
+      "player": "Martina Colmegna"
+    },
+    {
+      "rank": 404,
+      "player": "Tiphanie Lemaitre"
+    },
+    {
+      "rank": 405,
+      "player": "Valentini Grammatikopoulou"
+    },
+    {
+      "rank": 406,
+      "player": "Alina Shcherbinina"
+    },
+    {
+      "rank": 407,
+      "player": "Emma Lene"
+    },
+    {
+      "rank": 408,
+      "player": "Naho Sato"
+    },
+    {
+      "rank": 409,
+      "player": "Valentina Ivanov"
+    },
+    {
+      "rank": 410,
+      "player": "Beatrise Zeltina"
+    },
+    {
+      "rank": 411,
+      "player": "Sijia Wei"
+    },
+    {
+      "rank": 412,
+      "player": "Eva Bennemann"
+    },
+    {
+      "rank": 413,
+      "player": "Kira Pavlova"
+    },
+    {
+      "rank": 414,
+      "player": "Sonja Zhiyenbayeva"
+    },
+    {
+      "rank": 415,
+      "player": "Mio Mushika"
+    },
+    {
+      "rank": 416,
+      "player": "Stephanie Visscher"
+    },
+    {
+      "rank": 417,
+      "player": "Miho Kuramochi"
+    },
+    {
       "rank": 418,
-      "player": "Jiayi Wang"
+      "player": "Isabella Shinikova"
     },
     {
       "rank": 419,
-      "player": "Lucija Ciric Bagaric"
+      "player": "Jiayi Wang"
     },
     {
       "rank": 420,
@@ -1685,19 +1685,19 @@
     },
     {
       "rank": 421,
-      "player": "Marie Vogt"
+      "player": "Lucija Ciric Bagaric"
     },
     {
       "rank": 422,
-      "player": "Lia Karatancheva"
-    },
-    {
-      "rank": 423,
       "player": "Katerina Tsygourova"
     },
     {
-      "rank": 424,
+      "rank": 423,
       "player": "Sahaja Yamalapalli"
+    },
+    {
+      "rank": 424,
+      "player": "Anna Kubareva"
     },
     {
       "rank": 425,
@@ -1717,23 +1717,23 @@
     },
     {
       "rank": 429,
-      "player": "Lamis Alhussein Abdel Aziz"
+      "player": "Jule Niemeier"
     },
     {
       "rank": 430,
-      "player": "Carmen Gallardo Guevara"
+      "player": "Elina Nepliy"
     },
     {
       "rank": 431,
-      "player": "Dana Guzman"
+      "player": "Lamis Alhussein Abdel Aziz"
     },
     {
       "rank": 432,
-      "player": "Laura Mair"
+      "player": "Dana Guzman"
     },
     {
       "rank": 433,
-      "player": "Sapfo Sakellaridi"
+      "player": "Laura Mair"
     },
     {
       "rank": 434,
@@ -1741,83 +1741,83 @@
     },
     {
       "rank": 435,
-      "player": "Anna Kubareva"
+      "player": "Lia Karatancheva"
     },
     {
       "rank": 436,
-      "player": "Marie Mettraux"
+      "player": "Fernanda Labrana"
     },
     {
       "rank": 437,
-      "player": "Marina Stakusic"
+      "player": "Marie Mettraux"
     },
     {
       "rank": 438,
-      "player": "Julie Belgraver"
+      "player": "Marina Stakusic"
     },
     {
       "rank": 439,
-      "player": "Tena Lukas"
+      "player": "Julie Belgraver"
     },
     {
       "rank": 440,
-      "player": "Victoria Milovanova"
+      "player": "Carmen Gallardo Guevara"
     },
     {
       "rank": 441,
-      "player": "Adrienn Nagy"
+      "player": "Anja Stankovic"
     },
     {
       "rank": 442,
-      "player": "Kanon Sawashiro"
+      "player": "Tena Lukas"
     },
     {
       "rank": 443,
-      "player": "Angella Okutoyi"
+      "player": "Victoria Milovanova"
     },
     {
       "rank": 444,
-      "player": "Justina Gonzalez Daniele"
+      "player": "Kanon Sawashiro"
     },
     {
       "rank": 445,
-      "player": "Jodie Burrage"
+      "player": "Angella Okutoyi"
     },
     {
       "rank": 446,
-      "player": "Jule Niemeier"
+      "player": "Jodie Burrage"
     },
     {
       "rank": 447,
-      "player": "Astra Sharma"
+      "player": "Esther Adeshina"
     },
     {
       "rank": 448,
-      "player": "Jiaqi Wang"
+      "player": "Astra Sharma"
     },
     {
       "rank": 449,
-      "player": "Irina-Camelia Begu"
+      "player": "Jiaqi Wang"
     },
     {
       "rank": 450,
-      "player": "Cagla Buyukakcay"
+      "player": "Irina-Camelia Begu"
     },
     {
       "rank": 451,
-      "player": "Anouck Vrancken Peeters"
+      "player": "Cagla Buyukakcay"
     },
     {
       "rank": 452,
-      "player": "Kayo Nishimura"
+      "player": "Sandra Samir"
     },
     {
       "rank": 453,
-      "player": "Momoko Kobori"
+      "player": "Kayo Nishimura"
     },
     {
       "rank": 454,
-      "player": "Tiantsoa Rakotomanga Rajaonah"
+      "player": "Momoko Kobori"
     },
     {
       "rank": 455,
@@ -1829,155 +1829,155 @@
     },
     {
       "rank": 457,
-      "player": "Sandra Samir"
+      "player": "Sapfo Sakellaridi"
     },
     {
       "rank": 458,
-      "player": "Natsumi Kawaguchi"
+      "player": "Justina Gonzalez Daniele"
     },
     {
       "rank": 459,
-      "player": "Kaja Juvan"
+      "player": "Natsumi Kawaguchi"
     },
     {
       "rank": 460,
-      "player": "Maria Sara Popa"
+      "player": "Tiantsoa Rakotomanga Rajaonah"
     },
     {
       "rank": 461,
-      "player": "Antonia Vergara Rivera"
+      "player": "Kaja Juvan"
     },
     {
       "rank": 462,
-      "player": "Boyoung Jeong"
+      "player": "Maria Sara Popa"
     },
     {
       "rank": 463,
-      "player": "Nahia Berecoechea"
-    },
-    {
-      "rank": 464,
-      "player": "Celia Cervino Ruiz"
-    },
-    {
-      "rank": 465,
-      "player": "Anja Stankovic"
-    },
-    {
-      "rank": 466,
-      "player": "Margaux Maquet"
-    },
-    {
-      "rank": 467,
-      "player": "Nauhany Vitoria Leme Da Silva"
-    },
-    {
-      "rank": 468,
-      "player": "Maria Urrutia"
-    },
-    {
-      "rank": 469,
-      "player": "Ekaterina Maklakova"
-    },
-    {
-      "rank": 470,
-      "player": "Esther Adeshina"
-    },
-    {
-      "rank": 471,
-      "player": "Camilla Zanolini"
-    },
-    {
-      "rank": 472,
-      "player": "Laura Hietaranta"
-    },
-    {
-      "rank": 473,
-      "player": "Kristina Kroitor"
-    },
-    {
-      "rank": 474,
-      "player": "Amelia Honer"
-    },
-    {
-      "rank": 475,
-      "player": "Eryn Cayetano"
-    },
-    {
-      "rank": 476,
-      "player": "Franziska Sziedat"
-    },
-    {
-      "rank": 477,
-      "player": "Fernanda Labrana"
-    },
-    {
-      "rank": 478,
       "player": "Daria Yesypchuk"
     },
     {
+      "rank": 464,
+      "player": "Camilla Zanolini"
+    },
+    {
+      "rank": 465,
+      "player": "Antonia Vergara Rivera"
+    },
+    {
+      "rank": 466,
+      "player": "Boyoung Jeong"
+    },
+    {
+      "rank": 467,
+      "player": "Celia Cervino Ruiz"
+    },
+    {
+      "rank": 468,
+      "player": "Margaux Maquet"
+    },
+    {
+      "rank": 469,
+      "player": "Ilinca Amariei"
+    },
+    {
+      "rank": 470,
+      "player": "Maria Urrutia"
+    },
+    {
+      "rank": 471,
+      "player": "Ekaterina Maklakova"
+    },
+    {
+      "rank": 472,
+      "player": "Amelia Honer"
+    },
+    {
+      "rank": 473,
+      "player": "Giulia Safina Popa"
+    },
+    {
+      "rank": 474,
+      "player": "Laura Hietaranta"
+    },
+    {
+      "rank": 475,
+      "player": "Kristina Kroitor"
+    },
+    {
+      "rank": 476,
+      "player": "Anouck Vrancken Peeters"
+    },
+    {
+      "rank": 477,
+      "player": "Eryn Cayetano"
+    },
+    {
+      "rank": 478,
+      "player": "Franziska Sziedat"
+    },
+    {
       "rank": 479,
-      "player": "Isis Louise van Den Broek"
+      "player": "Adrienn Nagy"
     },
     {
       "rank": 480,
-      "player": "Thea Frodin"
+      "player": "Isis Louise van Den Broek"
     },
     {
       "rank": 481,
-      "player": "Nina Radovanovic"
+      "player": "Thea Frodin"
     },
     {
       "rank": 482,
-      "player": "Jenna Defalco"
-    },
-    {
-      "rank": 483,
-      "player": "Ena Shibahara"
-    },
-    {
-      "rank": 484,
-      "player": "Tatiana Pieri"
-    },
-    {
-      "rank": 485,
       "player": "Viola Turini"
     },
     {
+      "rank": 483,
+      "player": "Nina Radovanovic"
+    },
+    {
+      "rank": 484,
+      "player": "Jenna Defalco"
+    },
+    {
+      "rank": 485,
+      "player": "Ena Shibahara"
+    },
+    {
       "rank": 486,
-      "player": "Carson Tanguilig"
+      "player": "Tatiana Pieri"
     },
     {
       "rank": 487,
-      "player": "Alana Subasic"
+      "player": "Carson Tanguilig"
     },
     {
       "rank": 488,
-      "player": "Annika Penickova"
+      "player": "Nahia Berecoechea"
     },
     {
       "rank": 489,
-      "player": "Maaya Rajeshwaran Revathi"
+      "player": "Alana Subasic"
     },
     {
       "rank": 490,
-      "player": "Pia Lovric"
+      "player": "Annika Penickova"
     },
     {
       "rank": 491,
-      "player": "Alana Smith"
+      "player": "Maaya Rajeshwaran Revathi"
     },
     {
       "rank": 492,
-      "player": "Amarissa Toth"
+      "player": "Pia Lovric"
     },
     {
       "rank": 493,
-      "player": "Reina Goto"
+      "player": "Nauhany Vitoria Leme Da Silva"
     },
     {
       "rank": 494,
-      "player": "Clara Vlasselaer"
+      "player": "Alana Smith"
     },
     {
       "rank": 495,
@@ -1985,23 +1985,23 @@
     },
     {
       "rank": 496,
-      "player": "Astrid Cirotte"
+      "player": "Amarissa Toth"
     },
     {
       "rank": 497,
-      "player": "Isabella Serban"
+      "player": "Lucie Petruzelova"
     },
     {
       "rank": 498,
-      "player": "Denislava Glushkova"
+      "player": "Reina Goto"
     },
     {
       "rank": 499,
-      "player": "Kristina Penickova"
+      "player": "Clara Vlasselaer"
     },
     {
       "rank": 500,
-      "player": "Andreea Prisacariu"
+      "player": "Felitsata Dorofeeva-Rybas"
     }
   ]
 }
